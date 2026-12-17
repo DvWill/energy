@@ -53,6 +53,10 @@ export function Benefits() {
       <span className="founders-orbit founders-orbit-right" aria-hidden="true" />
       <Container className="founders-layout founders-layout-group">
         <div className="founder-column founder-column-guilherme">
+          <div className="founder-caption founder-caption-guilherme">
+            <strong>GUILHERME</strong>
+            <span>SÓCIO-FUNDADOR</span>
+          </div>
           <div className="founder-portrait founder-portrait-guilherme">
             <Image
               src={withBasePath("/images/fundadores/guilherme-recortado.png")}
@@ -62,10 +66,6 @@ export function Benefits() {
               sizes="(max-width: 680px) 48vw, 32vw"
               loading="eager"
             />
-          </div>
-          <div className="founder-caption founder-caption-guilherme">
-            <strong>GUILHERME</strong>
-            <span>SÓCIO-FUNDADOR</span>
           </div>
         </div>
         <Reveal className="founders-copy">
@@ -80,6 +80,10 @@ export function Benefits() {
           <span className="founders-copy-line" aria-hidden="true" />
         </Reveal>
         <div className="founder-column founder-column-max">
+          <div className="founder-caption founder-caption-max">
+            <strong>MAX</strong>
+            <span>SÓCIO-FUNDADOR</span>
+          </div>
           <div className="founder-portrait founder-portrait-max">
             <Image
               src={withBasePath("/images/fundadores/max-recortado.png")}
@@ -89,10 +93,6 @@ export function Benefits() {
               sizes="(max-width: 680px) 48vw, 32vw"
               loading="eager"
             />
-          </div>
-          <div className="founder-caption founder-caption-max">
-            <strong>MAX</strong>
-            <span>SÓCIO-FUNDADOR</span>
           </div>
         </div>
       </Container>
