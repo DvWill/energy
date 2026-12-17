@@ -8,39 +8,44 @@ import { withBasePath } from "@/lib/base-path";
 
 const testimonials = [
   {
-    src: "/assets/depoimentos/pastor-marcos-cidade-ocidental.mp4",
-    poster: "/assets/depoimentos/capas/pastor-marcos-cidade-ocidental.webp",
-    label: "Depoimento do Pastor Marcos, Cidade Ocidental",
+    src: "/assets/depoimentos/abel.mp4",
+    poster: "/assets/depoimentos/capas/abel.webp",
+    label: "Depoimento de Abel",
   },
   {
-    src: "/assets/depoimentos/rosilda-e-abel-valparaiso.mp4",
-    poster: "/assets/depoimentos/capas/rosilda-e-abel-valparaiso.webp",
-    label: "Depoimento de Rosilda e Abel, Valparaíso",
+    src: "/assets/depoimentos/adriana-cidade-ocidental.mp4",
+    poster: "/assets/depoimentos/capas/adriana-cidade-ocidental.webp",
+    label: "Depoimento de Adriana, Cidade Ocidental",
   },
   {
-    src: "/assets/depoimentos/raiane-jardim-inga.mp4",
-    poster: "/assets/depoimentos/capas/raiane-jardim-inga.webp",
-    label: "Depoimento de Raiane, Jardim Ingá",
+    src: "/assets/depoimentos/fernando-cidade-ocidental.mp4",
+    poster: "/assets/depoimentos/capas/fernando-cidade-ocidental.webp",
+    label: "Depoimento de Fernando, Cidade Ocidental",
   },
   {
-    src: "/assets/depoimentos/laerson-cidade-ocidental.mp4",
-    poster: "/assets/depoimentos/capas/laerson-cidade-ocidental.webp",
-    label: "Depoimento de Laerson, Cidade Ocidental",
+    src: "/assets/depoimentos/irismar-cidade-ocidental.mp4",
+    poster: "/assets/depoimentos/capas/irismar-cidade-ocidental.webp",
+    label: "Depoimento de Irismar, Cidade Ocidental",
   },
   {
-    src: "/assets/depoimentos/dona-neuma-marajo.mp4",
-    poster: "/assets/depoimentos/capas/dona-neuma-marajo.webp",
-    label: "Depoimento de Dona Neuma, Marajó",
+    src: "/assets/depoimentos/julio-jardim-inga.mp4",
+    poster: "/assets/depoimentos/capas/julio-jardim-inga.webp",
+    label: "Depoimento de Julio, Jardim Ingá",
   },
   {
-    src: "/assets/depoimentos/depoimento-abel-valparaiso.mp4",
-    poster: "/assets/depoimentos/capas/depoimento-abel-valparaiso.webp",
-    label: "Depoimento de Abel, Valparaíso",
+    src: "/assets/depoimentos/linda-jardim-inga.mp4",
+    poster: "/assets/depoimentos/capas/linda-jardim-inga.webp",
+    label: "Depoimento de Linda, Jardim Ingá",
   },
   {
-    src: "/assets/depoimentos/whatsapp-audio-2026-10-21.mp4",
-    poster: "/assets/depoimentos/capas/whatsapp-audio-2026-10-21.webp",
+    src: "/assets/depoimentos/cliente-energy-1.mp4",
+    poster: "/assets/depoimentos/capas/cliente-energy-1.webp",
     label: "Depoimento de cliente",
+  },
+  {
+    src: "/assets/depoimentos/cliente-energy-2.mp4",
+    poster: "/assets/depoimentos/capas/cliente-energy-2.webp",
+    label: "Depoimento de cliente Energy 2",
   },
 ] as const;
 
@@ -194,10 +199,6 @@ export function CustomerTestimonialsSection() {
           >
             <div className="testimonials-track">
               {testimonials.map((testimonial, index) => {
-                const nearActive = Math.min(
-                  Math.abs(index - active),
-                  testimonials.length - Math.abs(index - active),
-                ) <= 1;
                 return (
                   <article
                     ref={(element) => {
@@ -215,7 +216,7 @@ export function CustomerTestimonialsSection() {
                       controls
                       playsInline
                       poster={withBasePath(testimonial.poster)}
-                      preload={nearActive ? "metadata" : "none"}
+                      preload="metadata"
                       onPlay={() => {
                         pauseAll(index);
                         setPlaying(index);

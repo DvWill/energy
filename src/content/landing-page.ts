@@ -9,12 +9,19 @@ export const siteContent = {
     email: "contato@energysolucoes.net",
     whatsappLabel: "+55 61 99356-1108",
     whatsappUrl: "https://wa.me/5561993561108",
-    location: "Cidade Ocidental, GO",
-    map: {
-      title: "Localização da Energy em Cidade Ocidental, Goiás",
-      embedUrl:
-        "https://www.google.com/maps?q=Cidade%20Ocidental%2C%20Goi%C3%A1s&output=embed",
-    },
+    locations: [
+      {
+        name: "Loja Valparaíso de Goiás",
+        address: "Etapa E, Valparaíso I, Valparaíso de Goiás - GO",
+        cep: "CEP 72876-580",
+      },
+      {
+        name: "Loja Cidade Ocidental",
+        address:
+          "Super Quadra 13 - Quadra 08, Lote 18, Loja 02 - Centro, Cidade Ocidental - GO",
+        cep: "CEP 72880-524",
+      },
+    ],
   },
   navigation: [
     { label: "Calculadora", href: "/#calculadora" },

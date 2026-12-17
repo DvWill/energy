@@ -31,7 +31,11 @@ export function SiteFooter() {
             WhatsApp: {c.contact.whatsappLabel}
           </a>
           <a href={`mailto:${c.contact.email}`}>{c.contact.email}</a>
-          <span>{c.contact.location}</span>
+          {c.contact.locations.map((location) => (
+            <span key={location.name}>
+              {location.name}: {location.address} — {location.cep}
+            </span>
+          ))}
         </div>
         <div>
           <strong>Informações</strong>

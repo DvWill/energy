@@ -10082,6 +10082,86 @@ html[data-theme="dark"] .faq-location-section .faq-item {
   border: 0;
 }
 
+.faq-location-map-panel {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.faq-location-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.faq-location-tabs button {
+  min-height: 42px;
+  padding: 9px 14px;
+  border: 1px solid rgba(23, 63, 109, .16);
+  border-radius: 999px;
+  background: #fff;
+  color: #173f6d;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 780;
+  cursor: pointer;
+}
+.faq-location-tabs button.is-active {
+  border-color: #f95f1b;
+  background: #f95f1b;
+  color: #fff;
+}
+.faq-location-tabs button:focus-visible,
+.faq-location-address a:focus-visible {
+  outline: 3px solid rgba(249, 95, 27, .4);
+  outline-offset: 3px;
+}
+.faq-location-address {
+  display: grid;
+  gap: 3px;
+  color: #52525b;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.faq-location-address strong { color: #202a35; }
+.faq-location-address a {
+  width: fit-content;
+  margin-top: 3px;
+  color: #d84d10;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+html[data-theme="dark"] .faq-location-tabs button {
+  border-color: var(--dark-border);
+  background: var(--dark-blue-deep);
+  color: #f4f7fb;
+}
+html[data-theme="dark"] .faq-location-tabs button.is-active {
+  border-color: #ff9a64;
+  background: #f95f1b;
+  color: #fff;
+}
+html[data-theme="dark"] .faq-location-address { color: #bdcad8; }
+html[data-theme="dark"] .faq-location-address strong { color: #f4f7fb; }
+html[data-theme="dark"] .faq-location-address a { color: #ff9a64; }
+
+/* Keep the location switcher legible over the section's orange surface. */
+html body main#conteudo.home-flow .faq-location-tabs button {
+  color: #173f6d !important;
+}
+html body main#conteudo.home-flow .faq-location-tabs button.is-active {
+  border-color: #0a2b49 !important;
+  background: #0a2b49 !important;
+  color: #fff !important;
+}
+html[data-theme="dark"] body main#conteudo.home-flow .faq-location-tabs button {
+  color: #f4f7fb !important;
+}
+html[data-theme="dark"] body main#conteudo.home-flow .faq-location-tabs button.is-active {
+  border-color: #ff9a64 !important;
+  background: #f95f1b !important;
+  color: #fff !important;
+}
+
 html[data-theme="dark"] .solar-metrics-section {
   background: linear-gradient(
     to bottom,
@@ -12242,24 +12322,24 @@ html[data-theme="light"] body .home-flow .company-carousel-arrow { border-color:
 }
 
 .founder-caption {
-  position: absolute;
-  z-index: 2;
-  bottom: clamp(28px, 3vw, 46px);
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   gap: 4px;
-  padding: 10px 14px;
+  align-items: center;
+  width: 100%;
+  padding: 10px 8px 18px;
+  text-align: center;
   text-shadow: 0 2px 12px rgba(91, 26, 0, 0.26);
 }
 
 .founder-guilherme .founder-caption {
-  left: 1%;
-  text-align: left;
+  text-align: center;
 }
 
 .founder-max .founder-caption {
-  right: 1%;
-  text-align: right;
+  text-align: center;
 }
 
 .founder-caption strong {

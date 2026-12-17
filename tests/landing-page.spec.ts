@@ -187,7 +187,7 @@ test("indicadores contam ao entrar na viewport e o mapa permanece acessível", a
   });
 
   const map = page.getByTitle(
-    "Localização da Energy em Cidade Ocidental, Goiás",
+    "Localização da Energy em Valparaíso de Goiás, Goiás",
   );
   await expect(map).toHaveAttribute("loading", "lazy");
   await expect(map).toHaveAttribute("src", /google\.com\/maps/);
