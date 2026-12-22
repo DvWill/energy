@@ -21,8 +21,6 @@ const locations = [
     name: "Loja Valparaíso de Goiás",
     address: "Etapa E, Valparaíso I, Valparaíso de Goiás - GO",
     cep: "CEP 72876-580",
-    embedUrl:
-      "https://www.google.com/maps?q=Etapa%20E%2C%20Valpara%C3%ADso%20I%2C%20Valpara%C3%ADso%20de%20Goi%C3%A1s%20-%20GO%2C%2072876-580&output=embed",
     mapsUrl:
       "https://www.google.com/maps?q=Etapa%20E%2C%20Valpara%C3%ADso%20I%2C%20Valpara%C3%ADso%20de%20Goi%C3%A1s%20-%20GO%2C%2072876-580",
     title: "Localização da Energy em Valparaíso de Goiás, Goiás",
@@ -34,10 +32,8 @@ const locations = [
     address:
       "Super Quadra 13 - Quadra 08, Lote 18, Loja 02 - Centro, Cidade Ocidental - GO",
     cep: "CEP 72880-524",
-    embedUrl:
-      "https://www.google.com/maps?q=Energy%20Solu%C3%A7%C3%B5es%20-%20Energia%20Solar%2C%20Cidade%20Ocidental%20-%20GO&output=embed",
     mapsUrl:
-      "https://maps.google.com/maps?ftid=0x9359857a5626ab2d:0xc79b55385a15b04c",
+      "https://www.google.com/maps?q=-16.0866629,-47.9856995&z=17",
     title: "Localização da Energy em Cidade Ocidental, Goiás",
   },
 ] as const;
@@ -155,16 +151,6 @@ export function FaqSection() {
             >
               Abrir no Google Maps
             </a>
-          </div>
-          <div className="faq-location-map-shell">
-            <iframe
-              className="faq-location-map"
-              src={selectedLocation.embedUrl}
-              title={selectedLocation.title}
-              loading="lazy"
-              allowFullScreen
-              referrerPolicy="no-referrer-when-downgrade"
-            />
           </div>
         </div>
       </Container>
